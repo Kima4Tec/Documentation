@@ -71,7 +71,7 @@ A valid HTTPS certificate is already present.
 
 Det betyder at Visual Studio allerede har oprettet og installeret et dev-certifikat — du behøver ikke oprette et nyt. Du skal bare eksportere det eksisterende:
 ```
-bashdotnet dev-certs https --export-path ./certificate.pfx --password "DinAdgangskode123!
+dotnet dev-certs https --export-path ./certificate.pfx --password "DinAdgangskode123!"
 ```
 
 
