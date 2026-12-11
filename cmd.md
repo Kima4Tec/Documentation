@@ -62,7 +62,7 @@ Shutdown with time
 shutdown with graphic
 
 ### getmac
-shows mac adress of local and remote machines
+shows mac address of local and remote machines
 
 ### wmic product get name
 gives a list of all app on system
